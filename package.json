@@ -1,0 +1,1 @@
+{"description":"KAMPUNG CUP — street soccer 3v3 at dusk on a dirt village pitch. Entry for the make.fun best-soccer-game bounty.","license":"MIT","name":"kampung-cup","private":true,"scripts":{"hand-in":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
